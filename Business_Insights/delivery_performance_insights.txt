@@ -1,0 +1,10 @@
+DELIVERY PERFORMANCE ANALYSIS
+
+Total Orders Analyzed: 96,470
+On-Time Deliveries: 88,644 (91.89%)
+Late Deliveries: 7,826 (8.11%)
+Average Delay Across All Orders: 0.77 days
+
+Business Recommendation:
+Investigate delayed deliveries and improve logistics
+to increase customer satisfaction.

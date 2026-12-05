@@ -1,0 +1,12 @@
+E-COMMERCE ORDER CANCELLATION ANALYSIS
+
+Total Orders: 99,441
+Canceled Orders: 625
+Cancellation Rate: 0.63%
+
+Business Insight:
+The cancellation rate is 0.63% of total orders.
+
+Business Recommendation:
+Investigate cancellation reasons and improve order processing
+to reduce canceled orders.
